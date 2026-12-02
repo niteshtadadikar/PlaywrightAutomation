@@ -25,7 +25,7 @@ const config = defineConfig({
     actionTimeout: 20000,
     navigationTimeout: 20000,
     baseURL: 'https://www.saucedemo.com/',
-    headless: false,
+    headless: !!process.env.CI,
     browserName: 'chromium',
 
     screenshot: 'only-on-failure',
